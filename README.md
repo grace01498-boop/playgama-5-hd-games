@@ -7,15 +7,15 @@ All 5 games have been rebuilt as clean, Playgama-compliant packages with:
 - Bridge Storage (`bridge.storage.get` / `set`), `game_ready`, `PAUSE_STATE_CHANGED`, `AUDIO_STATE_CHANGED`, `platform.language`, and `showInterstitial()` wired at natural pauses
 - **100% PASS** on Playgama's official `precheck.mjs` (0 FAIL, 0 WARN on every build)
 
-## 1. Ready-to-Upload ZIP Files (`v1.1.0` — English UI, `1080 × 1920` Portrait)
+## 1. Ready-to-Upload ZIP Files (`v1.2.0` — English UI, `1080 × 1920` Portrait)
 
 | Game | ZIP File | Exact `contentSize` | Suggested Category | Orientation | Language |
 | :--- | :--- | ---: | :--- | :--- | :--- |
-| **Surgical Theater HD** | `/home/antigravity/playgama-zips/surgical-theater-hd-1.1.0.zip` | `53264` bytes (53 KB) | Simulation | Vertical (`1080×1920`) | English (`en`) |
-| **Star Vanguard HD** | `/home/antigravity/playgama-zips/star-vanguard-hd-1.1.0.zip` | `122701` bytes (120 KB) | Action / Shooter | Vertical (`1080×1920`) | English (`en`) |
-| **Crystal Relic HD** | `/home/antigravity/playgama-zips/crystal-relic-hd-1.1.0.zip` | `45786` bytes (45 KB) | Puzzle / Match-3 | Vertical (`1080×1920`) | English (`en`) |
-| **Royal Blackjack 21 HD** | `/home/antigravity/playgama-zips/royal-blackjack-hd-1.1.0.zip` | `82744` bytes (81 KB) | Card | Vertical (`1080×1920`) | English (`en`) |
-| **Apex GP HD** | `/home/antigravity/playgama-zips/apex-gp-hd-1.1.0.zip` | `215620` bytes (211 KB) | Racing | Vertical (`1080×1920`) | English (`en`) |
+| **Surgical Theater HD** | `/home/antigravity/playgama-zips/surgical-theater-hd-1.2.0.zip` | `53264` bytes (53 KB) | Simulation | Vertical (`1080×1920`) | English (`en`) |
+| **Star Vanguard HD** | `/home/antigravity/playgama-zips/star-vanguard-hd-1.2.0.zip` | `122701` bytes (120 KB) | Action / Shooter | Vertical (`1080×1920`) | English (`en`) |
+| **Crystal Relic HD** | `/home/antigravity/playgama-zips/crystal-relic-hd-1.2.0.zip` | `45786` bytes (45 KB) | Puzzle / Match-3 | Vertical (`1080×1920`) | English (`en`) |
+| **Royal Blackjack 21 HD** | `/home/antigravity/playgama-zips/royal-blackjack-hd-1.2.0.zip` | `82744` bytes (81 KB) | Card | Vertical (`1080×1920`) | English (`en`) |
+| **Apex GP HD** | `/home/antigravity/playgama-zips/apex-gp-hd-1.2.0.zip` | `215620` bytes (211 KB) | Racing | Vertical (`1080×1920`) | English (`en`) |
 
 > [!NOTE]
 > - All 5 games now have **100% English UI (`lang="en"`, 0 Hindi characters left)** and a **9:16 (`1080 × 1920`) vertical portrait layout** (`data-platform="1080x1920" data-orientation="portrait"`), stacked cleanly with zero horizontal overflow.
@@ -66,8 +66,8 @@ All 5 games have been rebuilt as clean, Playgama-compliant packages with:
 ---
 
 ## Direct ZIP Downloads (from GitHub)
-- [surgical-theater-hd-1.1.0.zip](https://github.com/grace01498-boop/playgama-5-hd-games/raw/main/zips/surgical-theater-hd-1.1.0.zip)
-- [star-vanguard-hd-1.1.0.zip](https://github.com/grace01498-boop/playgama-5-hd-games/raw/main/zips/star-vanguard-hd-1.1.0.zip)
-- [crystal-relic-hd-1.1.0.zip](https://github.com/grace01498-boop/playgama-5-hd-games/raw/main/zips/crystal-relic-hd-1.1.0.zip)
-- [royal-blackjack-hd-1.1.0.zip](https://github.com/grace01498-boop/playgama-5-hd-games/raw/main/zips/royal-blackjack-hd-1.1.0.zip)
-- [apex-gp-hd-1.1.0.zip](https://github.com/grace01498-boop/playgama-5-hd-games/raw/main/zips/apex-gp-hd-1.1.0.zip)
+- [surgical-theater-hd-1.2.0.zip](https://github.com/grace01498-boop/playgama-5-hd-games/raw/main/zips/surgical-theater-hd-1.2.0.zip)
+- [star-vanguard-hd-1.2.0.zip](https://github.com/grace01498-boop/playgama-5-hd-games/raw/main/zips/star-vanguard-hd-1.2.0.zip)
+- [crystal-relic-hd-1.2.0.zip](https://github.com/grace01498-boop/playgama-5-hd-games/raw/main/zips/crystal-relic-hd-1.2.0.zip)
+- [royal-blackjack-hd-1.2.0.zip](https://github.com/grace01498-boop/playgama-5-hd-games/raw/main/zips/royal-blackjack-hd-1.2.0.zip)
+- [apex-gp-hd-1.2.0.zip](https://github.com/grace01498-boop/playgama-5-hd-games/raw/main/zips/apex-gp-hd-1.2.0.zip)
